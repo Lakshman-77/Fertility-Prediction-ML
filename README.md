@@ -3,31 +3,6 @@
 ## 📌 Overview
 This project focuses on predicting fertility outcomes using machine learning techniques based on clinical semen analysis data. The goal is to analyze biological features such as sperm count, motility, and morphology to classify fertility levels accurately.
 
----
-
-## 📂 Project Structure
-
-fertility-prediction/
-│
-├── data/
-│ ├── raw/
-│ ├── processed/
-│ ├── scaled/
-│ ├── pca/
-│ ├── pca99/
-│
-├── notebooks/
-│ ├── logistic_regression.ipynb
-│ ├── svm.ipynb
-│ ├── random_forest.ipynb
-│ ├── xgboost.ipynb
-│
-├── report/
-│ ├── Fertility_Prediction_ML_Report.pdf
-│ ├── Fertility_Prediction_ML_Report.zip
-│
-├── README.md
-
 
 ---
 
